@@ -1,0 +1,26 @@
+!!python/object:__main__.EvalConfig
+checkpoint_path: !!python/object/apply:pathlib.PosixPath
+  - #checkpoint path
+test_data: !!python/object/apply:pathlib.PosixPath
+  - #test labelled data pickle file path
+device:
+  - 0
+log_video_rate: 100
+real_data: True
+load_eval_config: !!python/object/apply:pathlib.PosixPath
+  - egoaction/config/slam_ego_action.yml
+smpl_root:
+  - !!python/object/apply:pathlib.PosixPath
+    - # real data path
+    - EgoSimRealRoot
+video_path:
+  - !!python/object/apply:pathlib.PosixPath
+    - # real data path
+    - EgoSimRealRoot
+airsim_rec_path:
+  - !!python/object/apply:pathlib.PosixPath
+    - # real data path
+    - EgoSimRealRoot
+smpl-chunks-dir: !!python/object/apply:pathlib.PosixPath
+# results path
+  - reconstructions/align_to_smpl/

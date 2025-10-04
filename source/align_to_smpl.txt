@@ -1,0 +1,144 @@
+Running align_to_smpl script...
+APE w.r.t. translation part (m)
+(not aligned)
+
+       max	7.165829
+      mean	2.873696
+    median	1.979460
+       min	0.000649
+      rmse	3.591508
+       sse	8603.587411
+       std	2.154253
+
+RPE w.r.t. point distance (m)
+for delta = 1 (frames) using all pairs
+(not aligned)
+
+       max	0.131625
+      mean	0.041203
+    median	0.038281
+       min	0.000009
+      rmse	0.049184
+       sse	1.611069
+       std	0.026858
+
+Running align_to_smpl script...
+APE w.r.t. translation part (m)
+(not aligned)
+
+       max	8.263426
+      mean	2.350703
+    median	1.596427
+       min	0.000359
+      rmse	3.290525
+       sse	7221.978885
+       std	2.302553
+
+RPE w.r.t. point distance (m)
+for delta = 1 (frames) using all pairs
+(not aligned)
+
+       max	1.251008
+      mean	0.045135
+    median	0.030418
+       min	0.000126
+      rmse	0.108955
+       sse	7.906190
+       std	0.099167
+
+Running align_to_smpl script...
+APE w.r.t. translation part (m)
+(not aligned)
+
+       max	8.062548
+      mean	3.776972
+    median	3.694596
+       min	0.000494
+      rmse	4.309236
+       sse	12385.865884
+       std	2.074608
+
+RPE w.r.t. point distance (m)
+for delta = 1 (frames) using all pairs
+(not aligned)
+
+       max	0.147009
+      mean	0.034078
+    median	0.028668
+       min	0.000067
+      rmse	0.042564
+       sse	1.206568
+       std	0.025503
+
+Running align_to_smpl script...
+APE w.r.t. translation part (m)
+(not aligned)
+
+       max	7.034739
+      mean	3.192151
+    median	2.853991
+       min	0.001067
+      rmse	3.722833
+       sse	9244.274507
+       std	1.915634
+
+RPE w.r.t. point distance (m)
+for delta = 1 (frames) using all pairs
+(not aligned)
+
+       max	0.182328
+      mean	0.032532
+    median	0.026894
+       min	0.000007
+      rmse	0.040302
+       sse	1.081729
+       std	0.023788
+
+Running align_to_smpl script...
+APE w.r.t. translation part (m)
+(not aligned)
+
+       max	9.737926
+      mean	4.032741
+    median	3.631983
+       min	0.000696
+      rmse	4.864776
+       sse	15785.250435
+       std	2.720854
+
+RPE w.r.t. point distance (m)
+for delta = 1 (frames) using all pairs
+(not aligned)
+
+       max	0.158538
+      mean	0.049063
+    median	0.044518
+       min	0.000005
+      rmse	0.059339
+       sse	2.345101
+       std	0.033376
+
+Running align_to_smpl script...
+APE w.r.t. translation part (m)
+(not aligned)
+
+       max	9.177448
+      mean	4.391525
+    median	4.398547
+       min	0.000514
+      rmse	4.993012
+       sse	16628.424170
+       std	2.375853
+
+RPE w.r.t. point distance (m)
+for delta = 1 (frames) using all pairs
+(not aligned)
+
+       max	0.191504
+      mean	0.042892
+    median	0.041246
+       min	0.000171
+      rmse	0.051720
+       sse	1.781554
+       std	0.028901
+
